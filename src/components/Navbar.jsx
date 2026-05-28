@@ -4,9 +4,10 @@ function Navbar() {
   return (
     <nav className="navbar">
         <Link to="/">Home</Link>
-        <Link to="/pagina1">Página 1</Link>
-        <Link to="/pagina2">Página II</Link>
-        <Link to="/pagina3">Página três</Link>
+        <Link to="/estadios">Estádios</Link>
+        <Link to="/jogadores">Jogadores</Link>
+        <Link to="/jogos">Jogos</Link>
+        <Link to="/selecoes">Seleções</Link>
     </nav>
   )
 }
